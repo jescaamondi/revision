@@ -1,3 +1,5 @@
-soap
-oil
-shoes
+450B
+255B
+195B
+3B
+220B
